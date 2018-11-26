@@ -40,7 +40,8 @@ convert to [topleft, bottomright]
  - Go to https://www.latlong.net/lat-long-utm.html and convert the coordinates to UTM 
  - best is to use `0 0 0 0`
 6. Upload UTM coords
-```aws s3 cp jon/code/odm_orthophoto/odm_orthophoto_corners.txt s3://pylot/gis/cal/jon/code/odm_orthophoto/odm_orthophoto_corners.txt
+```
+aws s3 cp jon/code/odm_orthophoto/odm_orthophoto_corners.txt s3://pylot/gis/cal/jon/code/odm_orthophoto/odm_orthophoto_corners.txt
 ```
 7. Add atlas asset:
  - key - relevant path to `pylot` bucket
