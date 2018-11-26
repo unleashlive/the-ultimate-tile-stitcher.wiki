@@ -1,3 +1,7 @@
+0. Scrape tiles (example):
+```
+python3.6 scraper.py --poly football.json --zoom 20 --url "https://public-tiles.dronedeploy.com/000001_CAMPFIREMERGED_ortho_combined/{z}/{x}/{y}.png?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wdWJsaWMtdGlsZXMuZHJvbmVkZXBsb3kuY29tLzAwMDAwMV9DQU1QRklSRU1FUkdFRF9vcnRob19jb21iaW5lZC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoyMTQ1OTE0OTU4fX19XX0_&Signature=fU7e86EFcMvXB13wV9u7HkBWleGnXG05T6jjMdzMaBXUIFhTAKmKubhSkZp9X8XrHEGC5WQR5XjN6fQEj7NAZweJmZCknyD7gb4IdwG3OZSP854Kp6l~XnS6NVjlIkm9c6XYvaGX80eOlOAQGGpsq3qrw5NT92emLQhs05aswW18kPxjW7N~V-Hx0c4bjsrtZ6I7z8Vo7EaHb4qa68vqKjdx31Xk2u96hf2rch6Qbsm4bAsc1HqjBP2os7c3r-W~7KbShzrcSY27MACqfMrbK0~fjPBl1qJOsLixOXK27JfWWUKazxhKcOtZDG74--j-sHoR33H~6VXT2pvzl9mJpg__&Key-Pair-Id=APKAJXGC45PGQXCMCXSA" --out-dir tiles_large --max-connections 4 --retries 10
+```
 1. Use `pyramidize.sh` to create pyramid of tiles for the tiles scraped by scraper.py.
 2. Upload tiles to S3 folder e.g. 
 ```
